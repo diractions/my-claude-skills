@@ -1,6 +1,6 @@
 ---
 name: stub-first-development
-description: Apply stub-first, outside-in development when building any new module, service, component, API endpoint, or system layer. Use this skill whenever the user is starting a new feature, system integration, or multi-layer application — especially when they want the full system wired up and testable early, before internal implementations are complete. Trigger phrases include: "start building", "new service", "new API", "add a module", "connect the frontend to", "scaffold", "wire up", "integrate with", or any time a new layer of a system needs to exist before it's fully implemented. Also trigger when the user shows a sketch, mockup, or HTML prototype and wants to start connecting it to real or placeholder data.
+description: Apply stub-first, outside-in development when building any new module, service, component, API endpoint, or system layer. Use this skill whenever the user is starting a new feature, system integration, or multi-layer application — especially when they want the full system wired up and testable early, before internal implementations are complete. Trigger phrases include "start building", "new service", "new API", "add a module", "connect the frontend to", "scaffold", "wire up", "integrate with", or any time a new layer of a system needs to exist before it's fully implemented. Also trigger when the user shows a sketch, mockup, or HTML prototype and wants to start connecting it to real or placeholder data.
 ---
 
 # Stub-First, Outside-In Development
